@@ -15,12 +15,12 @@ dynamic = ["version"]
 
 [dependency-groups]
 dev = [
-  "aws-lambda-powertools==3.40.0",
+  "aws-lambda-powertools==3.42.2",
   "coverage==7.18.0",
   "pytest-mock==3.15.1",
   "pytest==9.1.0",
-  "ruff==0.15.17",
-  "ty==0.0.49",
+  "ruff==0.17.6",
+  "ty==0.0.110",
 ]
 
 [tool.mypy]
@@ -40,7 +40,8 @@ exclude = ["deprecated-functions"]
 [tool.ruff.lint]
 # Rules listed at https://github.com/charliermarsh/ruff#supported-rules
 select = ["B", "D", "E", "F", "G", "I", "N", "S", "W", "ANN" ,"BLE", "C4", "C90", "CPY", "DTZ", "ERA", "PLW", "PT", "RET", "RUF", "SIM", "TRY", "UP"]
-ignore = ["D203", "D211", "D212", "E501", "F403", "F405", "S603"]
+# RUF105 and RUF201 push ruff only syntax. We keep `# noqa` and rule codes, see AGENTS.md.
+ignore = ["D203", "D211", "D212", "E501", "F403", "F405", "S603", "RUF105", "RUF201"]
 
 # Allow autofix for all enabled rules (when `--fix`) is provided.
 fixable = ["B", "D", "E", "F", "G", "I", "N", "S", "W", "ANN" ,"BLE", "C4", "C90", "CPY", "DTZ", "ERA", "PLW", "PT", "RET", "RUF", "SIM", "TRY", "UP"]
