@@ -19,7 +19,7 @@ def lambda_context() -> LambdaContext:
     mock_context._invoked_function_arn = (
         "arn:aws:lambda:us-east-1:123456789012:function:{__name__[5:]}"
     )
-    mock_context._memory_limit_in_mb = 128
+    mock_context._memory_limit_in_mb = "128"
     mock_context._aws_request_id = uuid.uuid4().hex
     mock_context._log_group_name = "/aws/lambda/{__name__[5:]}"
     mock_context._log_stream_name = "2023/11/06/[LATEST]abcdef123456"
