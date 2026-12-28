@@ -16,7 +16,7 @@ dynamic = ["version"]
 [dependency-groups]
 dev = [
   "aws-lambda-powertools==3.42.2",
-  "coverage==7.18.0",
+  "coverage==7.18.1",
   "pytest-mock==3.17.0",
   "pytest==9.2.0",
   "ruff==0.17.8",
